@@ -1,4 +1,4 @@
-/* ===== PADAJÍCÍ SNÍH – dárek zdarma od Eshop-chytre.cz (v3, 19. 12. 2026) =====
+/* ===== PADAJÍCÍ SNÍH – dárek zdarma od Eshop-chytre.cz (v4, 19. 12. 2026) =====
    Jediné, co tento kód dělá: kreslí přes stránku padající vločky.
    Nic nikam neposílá, nic dalšího nenačítá, nic neukládá.
    Vločky nepřekáží klikání (pointer-events:none). Na mobilu je jich méně,
@@ -13,9 +13,9 @@
         pocet: 70,                       /* počet vloček na počítači */
         pocetMobil: 35,                  /* počet vloček na mobilu (do 768 px) */
         mobil: true,                     /* false = na mobilu bez sněhu */
-        stranky: "uvod,kategorie",       /* uvod, kategorie, detail, kosik, ostatni – nebo vse */
+        stranky: "vse",                  /* vse, nebo jen některé: uvod, kategorie, detail, kosik, ostatni */
         od: "",                          /* např. "1. 12. 2026" = sněží od tohoto dne; "" = hned */
-        do: "31. 1. 2027",               /* do tohoto dne včetně; "" = pořád */
+        do: "",                          /* do tohoto dne včetně; "" = pořád */
         barva: "#ffffff",                /* barva vloček */
         stin: "rgba(120,150,200,.6)",    /* jemný stín, aby byly vidět i na bílé; "" = bez */
         velikost: 3,                     /* největší poloměr vločky v px */
