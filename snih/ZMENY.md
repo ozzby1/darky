@@ -1,8 +1,11 @@
 # Padající sníh – změny
 
+## v3 – 19. 12. 2026
+- Zákazník vkládá jen nastavení a odkaz. Kód se načítá z GitHubu přes jsDelivr (`snih.min.js`).
+- Bez ohlašování a bez jiných požadavků.
+
 ## v2 – 19. 12. 2026
-- Celý kód se vkládá přímo do Měřicích kódů (`snih.html`), nastavení je na začátku kódu.
-- Bez načítání z jiných webů a bez jakéhokoli ohlašování – jen vločky.
+- Celý kód vkládaný přímo do Měřicích kódů. Nahrazeno verzí v3.
 
 ## v1 – 19. 12. 2026
-- První verze (načítání přes jsDelivr, občasné ohlášení domény). Nahrazeno verzí v2.
+- První verze s občasným ohlášením domény. Nahrazeno.
