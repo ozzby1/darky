@@ -1,10 +1,10 @@
 # Dárky zdarma od Eshop-chytre.cz
 
 Malé doplňky pro e-shopy na [Eshop-rychle.cz](https://www.eshop-rychle.cz), které dáváme zdarma.
-Další doplňky a úpravy vzhledu najdete na **[eshop-chytre.cz](https://eshop-chytre.cz)**.
+Každý dárek je jeden kód, který vložíte celý do Měřicích kódů. Nic nikam neposílá a nic nenačítá z jiných webů.
 
-| Dárek | Odkaz pro vložení | Návod |
+| Dárek | Kód | Návod |
 | --- | --- | --- |
-| Padající sníh | `https://cdn.jsdelivr.net/gh/ozzby1/darky@main/snih/snih.min.js` | [snih/NAVOD.md](snih/NAVOD.md) |
+| Padající sníh | [snih/snih.html](snih/snih.html) | [snih/NAVOD.md](snih/NAVOD.md) |
 
-Soubory se rozesílají přes [jsDelivr](https://www.jsdelivr.com). Verzi `.min.js` vytváří jsDelivr sám.
+Další doplňky a úpravy vzhledu najdete na **[eshop-chytre.cz](https://eshop-chytre.cz)**.
